@@ -1,5 +1,5 @@
-
 import json
+
 import pytest
 
 from my_harness.tools.builtins import create_default_registry
